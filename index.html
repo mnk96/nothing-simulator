@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Симулятор Ничего</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Симулятор Ничего</h1>
+            <p class="subtitle">v1.0 · стабильная сборка</p>
+        </header>
+
+        <main>
+            <div class="status-grid">
+                <div class="status-card">
+                    <span class="label">Состояние</span>
+                    <span class="value" id="state">ничего</span>
+                </div>
+                <div class="status-card">
+                    <span class="label">Тиков прошло</span>
+                    <span class="value" id="ticks">0</span>
+                </div>
+                <div class="status-card">
+                    <span class="label">Событий</span>
+                    <span class="value" id="events">0</span>
+                </div>
+                <div class="status-card">
+                    <span class="label">Время работы</span>
+                    <span class="value" id="uptime">0.0с</span>
+                </div>
+            </div>
+
+            <div class="log" id="log">
+                <div class="log-line">[система] запуск... ничего не произошло</div>
+            </div>
+
+            <div class="controls">
+                <button id="doNothing">Ничего не сделать</button>
+                <button id="save" class="secondary">Сохранить ничего</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ничего не происходит. Так и задумано.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
